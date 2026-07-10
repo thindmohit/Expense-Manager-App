@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # expensemanager
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Expense-Manager-App
+The Expense Manager App is a mobile application developed using Flutter and Firebase that helps users record, track, and manage their daily expenses efficiently. The application provides a simple and user-friendly interface where users can add income and expense transactions, categorize spending, and monitor their financial activities in real time.
+>>>>>>> ea3fe8069fa597c2261c971c911e03a5458a20e8
