@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "725963098209",
+    "project_id": "expensemanager-ca32c",
+    "storage_bucket": "expensemanager-ca32c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725963098209:android:e0dcc8ec94cbbc0292c220",
+        "android_client_info": {
+          "package_name": "com.example.expensemanager"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "725963098209-cpq1cjlt1lk43vtatqakl5o3f8sjp0ip.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.expensemanager",
+            "certificate_hash": "9da990e6993d27fcbcf7378b108540bd8c375caa"
+          }
+        },
+        {
+          "client_id": "725963098209-pqespptifi181tmrvc32u2finogscmko.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFVdk0URiBCSKg1sEOf3kk_18o2uZzDzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "725963098209-pqespptifi181tmrvc32u2finogscmko.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "725963098209-9llnn04a12vd8vj7allef31nanviach4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.expensemanager"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
